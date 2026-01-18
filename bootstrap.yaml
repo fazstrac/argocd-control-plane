@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://forge.fudwin.xyz/fudwin/argocd-control-plane
+    repoURL: https://github.com/fazstrac/argocd-control-plane
     targetRevision: HEAD
     path: argocd/apps 
   destination:
